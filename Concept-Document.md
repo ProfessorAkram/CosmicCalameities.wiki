@@ -1,16 +1,18 @@
+# CONTENTS
 1. [GAME OVERVIEW](#1-game-overview )
    1. [HIGH CONCEPT](#11-high-concept)
 2. [GAME FEATURES](#2-game-features)
-   1. [[UNIQUE SELLING POINTS| Game Overview]]
-3. [[GAME OBJECTIVES | Game Objectives]]
-   1. [[SUB-OBJECTIVES | Game Objectives]]
-4. [[PREMISE | Premise]]
-   1. [[GAME SETTING | Premise]]
-   2. [[PLAYER’S ROLE | Premise]]
+   1. [UNIQUE SELLING POINTS](#21-unique-selling-points)
+3. [[GAME OBJECTIVES](#3-game-objectives)
+   1. [[SUB-OBJECTIVES](#31-sub-objectives)
+4. [PREMISE](#4-the-premise)
+   1. [GAME SETTING](#41-game-setting)
+   2. [PLAYER’S ROLE](#42-players-role)
+
+***
 
 
-
-# 1. Game Overview
+# 1 Game Overview
 * **TITLE:** Cosmic Calamities
 * **PLATFORM:** PC Standalone
 * **GENRE:** Action/Adventure 
@@ -27,7 +29,7 @@ Cosmic Calamities is a side-scrolling adventure game were players take the role 
 
 ***
 
-# 2. Game Features
+# 2 Game Features
 ## 2.1   Unique Selling Points 
 * Unique style of art 
 * Comedic Story and characters
