@@ -1,6 +1,6 @@
-1. [GAME OVERVIEW](#1.-game-overview )
-   1. [HIGH CONCEPT](#1.1-high-concept)
-2. [GAME FEATURES](#2.-game-features)
+1. [GAME OVERVIEW](#1-game-overview )
+   1. [HIGH CONCEPT](#11-high-concept)
+2. [GAME FEATURES](#2-game-features)
    1. [[UNIQUE SELLING POINTS| Game Overview]]
 3. [[GAME OBJECTIVES | Game Objectives]]
    1. [[SUB-OBJECTIVES | Game Objectives]]
@@ -10,7 +10,7 @@
 
 
 
-#1. Game Overview
+# 1. Game Overview
 * **TITLE:** Cosmic Calamities
 * **PLATFORM:** PC Standalone
 * **GENRE:** Action/Adventure 
@@ -18,7 +18,7 @@
 * **TARGET:** Casual gamers (aging from 8-10) 
 
 
-##1.1 High Concept
+## 1.1 High Concept
 
 Cosmic Calamities is a side-scrolling adventure game were players take the role of Al. U. Minium a robotic lifeform from the plant AI, on his mission to explore new planets in the vast uncharted regions of space. Players must avoid hazards, enemy attacks while at the same time collecting new resources and recording new lifeforms.
 
@@ -27,8 +27,8 @@ Cosmic Calamities is a side-scrolling adventure game were players take the role 
 
 ***
 
-#2. Game Features
-##2.1   Unique Selling Points 
+# 2. Game Features
+## 2.1   Unique Selling Points 
 * Unique style of art 
 * Comedic Story and characters
 * Fun for all ages 
