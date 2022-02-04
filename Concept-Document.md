@@ -1,5 +1,5 @@
 1. [GAME OVERVIEW](#1.-Game-Overview )
-   1. [HIGH CONCEPT](##1.1-High-concept)
+   1. [HIGH CONCEPT](#1.1-High-concept)
 2. [[GAME FEATURES | Game Overview]]
    1. [[UNIQUE SELLING POINTS| Game Overview]]
 3. [[GAME OBJECTIVES | Game Objectives]]
